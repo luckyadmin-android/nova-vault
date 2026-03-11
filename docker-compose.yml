@@ -1,0 +1,17 @@
+version: '3.8'
+services:
+  api:
+    build: ./backend
+    container_name: vault_api
+    env_file: .env
+    environment:
+      DATABASE_URL: ${DATABASE_URL}
+      PORT: ${PORT}
+    ports:
+      - "3001:3001"
+    volumes:
+      - ./frontend:/app/public
+    # Allow container to access host's localhost (for local Postgres)
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    restart: unless-stopped

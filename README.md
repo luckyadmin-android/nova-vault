@@ -1,50 +1,50 @@
-# 💎 NOVA Vault - Luxury Inventory Management
+# 💎 NOVA Vault - Quản Lý Kho Hàng Cao Cấp
 
-**NOVA Vault** is a high-end, independent web application designed for sophisticated inventory management. It features a luxury design aesthetic, robust backend integration with local PostgreSQL, and seamless deployment via Docker.
+**NOVA Vault** là một ứng dụng web độc lập, đẳng cấp được thiết kế để quản lý kho hàng một cách chuyên nghiệp. Ứng dụng sở hữu phong cách thiết kế sang trọng, khả năng tích hợp mạnh mẽ với cơ sở dữ liệu PostgreSQL cục bộ và triển khai dễ dàng thông qua Docker.
 
-## 🤝 Human-AI Partnership
+## 🤝 Sự Kết Hợp Giữa Con Người & AI
 
-This project is a testament to the power of human-machine collaboration. It was co-created through a dynamic partnership:
+Dự án này là minh chứng cho sức mạnh của sự phối hợp giữa con người và máy móc. Nó được đồng sáng tạo thông qua một mối quan hệ đối tác năng động:
 
-- **The Human (Visionary)**: Guided the project's strategy, defined the business logic, and performed critical quality assurance on real-world edge cases.
-- **Antigravity (AI Architect)**: Designed the system architecture, implemented the luxury UI/UX, and handled complex infrastructure orchestration (PostgreSQL & Docker).
+- **Con Người (Người Tầm Nhìn)**: Dẫn dắt chiến lược dự án, xác định logic kinh doanh và thực hiện kiểm soát chất lượng quan trọng trên các tình huống thực tế.
+- **Antigravity (Kiến Trúc Sư AI)**: Thiết kế kiến trúc hệ thống, triển khai giao diện UI/UX sang trọng và xử lý các cấu hình hạ tầng phức tạp (PostgreSQL & Docker).
 
-Together, we've built a system that combines human intuition and creative direction with AI-driven speed and precision.
+Cùng nhau, chúng tôi đã xây dựng một hệ thống kết hợp trực giác và định hướng sáng tạo của con người với tốc độ và độ chính xác của AI.
 
-## 🚀 The Problem & Solution
+## 🚀 Vấn Đề & Giải Pháp
 
-### The Problem
-Traditional inventory management software is often cluttered, visually uninspiring, and overly complex for small-to-medium collections of premium products. Users often struggle with:
-- **Poor Aesthetics**: Interfaces that look like spreadsheets from the 90s.
-- **Setup Complexity**: Difficulties in connecting local databases to containerized applications.
-- **Inflexible CRUD**: Rigid systems that don't allow for easy "on-the-fly" management.
+### Vấn Đề
+Các phần mềm quản lý kho truyền thống thường lộn xộn, thiếu cảm hứng về mặt thị giác và quá phức tạp đối với các bộ sưu tập sản phẩm cao cấp quy mô vừa và nhỏ. Người dùng thường gặp khó khăn với:
+- **Thẩm Mỹ Kém**: Giao diện trông giống như các bảng tính từ thập niên 90.
+- **Thiết Lập Phức Tạp**: Khó khăn trong việc kết nối cơ sở dữ liệu cục bộ với các ứng dụng chạy trong container.
+- **CRUD Thiếu Linh Hoạt**: Các hệ thống cứng nhắc không cho phép quản lý "tức thời" một cách dễ dàng.
 
-### The Solution: NOVA Vault
-**NOVA Vault** solves these pain points by providing:
-- **Luxury UI**: A "Glassmorphism" and "Gold" themed interface that makes inventory management feel like a premium experience.
-- **Local DB Integration**: Smart connectivity to your physical PostgreSQL installation via Docker networking.
-- **Dynamic CRUD**: A highly responsive, modal-driven management system (Create, Read, Update, Delete) that updates stats in real-time.
+### Giải Pháp: NOVA Vault
+**NOVA Vault** giải quyết những điểm yếu này bằng cách cung cấp:
+- **Giao Diện Luxury**: Giao diện theo phong cách "Glassmorphism" và tông màu "Gold" giúp việc quản lý kho trở thành một trải nghiệm đẳng cấp.
+- **Tích Hợp DB Cục Bộ**: Kết nối thông minh với bản cài đặt PostgreSQL vật lý của bạn thông qua mạng Docker.
+- **CRUD Năng Động**: Hệ thống quản lý dựa trên các cửa sổ Modal phản hồi nhanh (Thêm, Đọc, Sửa, Xóa) giúp cập nhật số liệu thống kê theo thời gian thực.
 
-## 🛠 Tech Stack
-- **Frontend**: Vanilla HTML5, CSS3 (Luxury Aesthetics), Javascript (ES6+)
+## 🛠 Công Nghệ Sử Dụng
+- **Frontend**: HTML5, CSS3 (Luxury Aesthetics), Javascript (ES6+)
 - **Backend**: Node.js & Express
-- **Database**: Local PostgreSQL
+- **Database**: PostgreSQL Cục bộ
 - **DevOps**: Docker & Docker Compose
 
-## 🏁 Getting Started
+## 🏁 Bắt Đầu
 
-### Prerequisites
-- Docker & Docker Compose installed.
-- PostgreSQL running locally on your machine.
+### Yêu Cầu Hệ Thống
+- Đã cài đặt Docker & Docker Compose.
+- PostgreSQL đang chạy cục bộ trên máy tính của bạn.
 
-### Installation
-1. Clone the repository: `git clone https://github.com/your-username/nova-vault.git`
-2. Configure your `.env` file with your local database credentials.
-3. Build and launch:
+### Cài Đặt
+1. Clone repository: `git clone https://github.com/your-username/nova-vault.git`
+2. Cấu hình tệp `.env` với thông tin đăng nhập database cục bộ của bạn.
+3. Build và khởi chạy:
    ```bash
    docker-compose up -d --build
    ```
-4. Access the vault: `http://localhost:3001`
+4. Truy cập kho lưu trữ: `http://localhost:3001`
 
 ---
-*Created with passion by Human & Antigravity.*
+*Được tạo ra với sự tâm huyết của Con Người & Antigravity.*
